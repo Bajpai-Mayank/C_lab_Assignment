@@ -126,7 +126,7 @@ int main(void)
     // String literal lives in static/read-only memory; str holds address of 'H'.
     // str is a char pointer (supports pointer arithmetic like str + 1), not a character.
     // *str is char 'H' (ASCII 72); passing *str to %s causes a segfault.
-    const char *str = "Hello World";
+    char *str = "Hello World";
     printf("String message print through pointer : %s\n", str);
 
     // ptrstr holds the address of pointer variable str.
@@ -151,7 +151,7 @@ int main(void)
     // int *ptr_const = &x; // Warning message shown but still works :>
 
     //*ptr_const = 100; The modification causes undefined behavior
-    printf("Constant variable data changed through pointer : %d , x : %d\n ", *ptr_const, x);
+    //printf("Constant variable data changed through pointer : %d , x : %d\n ", *ptr_const, x);
 
     // 1. Experiment:1 keeping pointer type const
     Experiment1();

@@ -137,8 +137,7 @@ int main()
         int a = 0, b = 0;
         char ply_a[100];
         char ply_b[100];
-        while (getchar() != '\n')
-            ;
+        while (getchar() != '\n');
         printf("==============DICE GAME============\n");
         printf("Player A: Enter your Name : ");
         fgets(ply_a, sizeof(ply_a), stdin);
