@@ -97,7 +97,9 @@ void Experiment3()
 {
     int xc = 10;
     int yc = 20;
-    const int *const ptr = &xc;
+    //typedef shortcut
+    typedef const int *const ptrunit;
+    ptrunit ptr = &xc;
     printf("Original address of ptr : %p\n", ptr);
     // *ptr = 100; changing pointer value is not allowed
 
@@ -151,7 +153,7 @@ int main(void)
     // int *ptr_const = &x; // Warning message shown but still works :>
 
     //*ptr_const = 100; The modification causes undefined behavior
-    //printf("Constant variable data changed through pointer : %d , x : %d\n ", *ptr_const, x);
+    // printf("Constant variable data changed through pointer : %d , x : %d\n ", *ptr_const, x);
 
     // 1. Experiment:1 keeping pointer type const
     Experiment1();
