@@ -1,4 +1,5 @@
-
+//Problem was easy until String buffer issue not enter :<;
+//Intial code was written by me , buffer problem in string fixed using AI.
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
